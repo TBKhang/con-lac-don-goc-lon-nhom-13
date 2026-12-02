@@ -1,0 +1,5 @@
+Chiều dài dây L (m),Góc lệch ban đầu θ₀ (độ),Gia tốc trọng trường g (m/s²),Số chu kỳ,Số bước RK4 trên mỗi chu kỳ
+1,5,9.81,3,2000
+1,30,9.81,3,2000
+1,60,9.81,3,2000
+2,60,9.81,3,2000
